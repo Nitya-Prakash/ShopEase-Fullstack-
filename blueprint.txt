@@ -1,0 +1,4 @@
+Install all the packages- npm init, express, mongodb, cookie-parser, jsonwebtoken, bcrypt, debug, config, multer, ejs
+
+Write the boilerplate code for express in app.js -
+Do the authentication part 1st 
